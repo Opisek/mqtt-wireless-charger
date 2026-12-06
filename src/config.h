@@ -26,6 +26,6 @@
 #define COLOR_ERROR {255, 0, 0}
 #define COLOR_NO_WIFI {30, 0, 255}
 #define COLOR_NO_MQTT {0, 0, 255}
-#define COLOR_READY {0, 30, 255}
+#define COLOR_READY {0, 20, 255}
 #define COLOR_CHARGING {255, 30, 0}
 #define COLOR_FULL {0, 255, 0}
